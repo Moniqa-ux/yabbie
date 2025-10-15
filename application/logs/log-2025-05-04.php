@@ -1,0 +1,29 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-05-04 00:05:00 --> 404 Page Not Found: Admin/assets
+ERROR - 2025-05-04 01:12:55 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-05-04 01:12:55 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-05-04 01:12:56 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-05-04 04:31:06 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-05-04 04:31:16 --> 404 Page Not Found: Sites/default
+ERROR - 2025-05-04 04:31:20 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-05-04 09:30:36 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-05-04 09:30:38 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-05-04 09:30:40 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-05-04 13:24:04 --> 404 Page Not Found: Git/config
+ERROR - 2025-05-04 15:18:00 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-05-04 16:29:02 --> 404 Page Not Found: Statswpcom/e-202226.js
+ERROR - 2025-05-04 19:10:39 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-05-04 19:10:40 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-05-04 19:10:42 --> 404 Page Not Found: Wp-includes/pomo
+ERROR - 2025-05-04 19:10:53 --> 404 Page Not Found: Wp-includes/block-patterns
+ERROR - 2025-05-04 19:10:54 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-05-04 19:10:56 --> 404 Page Not Found: Wp-includes/sitemaps
+ERROR - 2025-05-04 19:10:58 --> 404 Page Not Found: Wp-includes/SimplePie
+ERROR - 2025-05-04 19:11:01 --> 404 Page Not Found: Wp-includes/widgets
+ERROR - 2025-05-04 19:11:02 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-05-04 19:53:42 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-05-04 19:53:42 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-05-04 19:53:43 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-05-04 19:53:43 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-05-04 20:08:54 --> 404 Page Not Found: Wp-content/plugins

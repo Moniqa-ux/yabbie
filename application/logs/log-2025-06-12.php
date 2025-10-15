@@ -1,0 +1,37 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-06-12 01:00:00 --> 404 Page Not Found: Git/config
+ERROR - 2025-06-12 01:50:51 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-06-12 01:50:52 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-06-12 01:50:52 --> 404 Page Not Found: Wp-json/oembed
+ERROR - 2025-06-12 03:11:26 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-06-12 03:11:39 --> 404 Page Not Found: Sites/default
+ERROR - 2025-06-12 03:11:41 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-06-12 03:52:59 --> 404 Page Not Found: Wp-json/sure-triggers
+ERROR - 2025-06-12 05:11:31 --> 404 Page Not Found: Statswpcom/e-202226.js
+ERROR - 2025-06-12 14:15:48 --> 404 Page Not Found: Config/php.ini
+ERROR - 2025-06-12 14:15:52 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-06-12 14:15:53 --> 404 Page Not Found: App_devphp/_profiler
+ERROR - 2025-06-12 14:15:55 --> 404 Page Not Found: Config/config.php
+ERROR - 2025-06-12 14:15:57 --> 404 Page Not Found: Config/config.ini
+ERROR - 2025-06-12 14:15:58 --> 404 Page Not Found: Config/environments
+ERROR - 2025-06-12 14:15:58 --> 404 Page Not Found: Resources/application.conf
+ERROR - 2025-06-12 14:16:00 --> 404 Page Not Found: Debug/default
+ERROR - 2025-06-12 14:16:00 --> 404 Page Not Found: Dev/phpinfo.php
+ERROR - 2025-06-12 14:16:04 --> 404 Page Not Found: _profiler/phpinfo
+ERROR - 2025-06-12 14:16:04 --> 404 Page Not Found: Storage/logs
+ERROR - 2025-06-12 14:16:05 --> 404 Page Not Found: Configs/application.ini
+ERROR - 2025-06-12 14:16:05 --> 404 Page Not Found: Login/index.php
+ERROR - 2025-06-12 14:16:05 --> 404 Page Not Found: Src/main
+ERROR - 2025-06-12 14:16:06 --> 404 Page Not Found: Install/index.php
+ERROR - 2025-06-12 14:16:08 --> 404 Page Not Found: App/config.py
+ERROR - 2025-06-12 14:16:08 --> 404 Page Not Found: App/settings.py
+ERROR - 2025-06-12 14:16:09 --> 404 Page Not Found: Conf/application.conf
+ERROR - 2025-06-12 14:16:12 --> 404 Page Not Found: Dashboard/phpinfo.php
+ERROR - 2025-06-12 14:16:13 --> 404 Page Not Found: _profiler/phpinfo.php
+ERROR - 2025-06-12 14:16:13 --> 404 Page Not Found: Public/client
+ERROR - 2025-06-12 14:16:13 --> 404 Page Not Found: Symfony/_profiler
+ERROR - 2025-06-12 14:16:14 --> 404 Page Not Found: Aws/config
+ERROR - 2025-06-12 14:16:14 --> 404 Page Not Found: Debug/default
+ERROR - 2025-06-12 14:16:16 --> 404 Page Not Found: Config/db.sql
+ERROR - 2025-06-12 16:03:49 --> 404 Page Not Found: Api/index.php

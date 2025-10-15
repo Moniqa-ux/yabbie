@@ -1,0 +1,29 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-03-11 02:30:01 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-03-11 02:30:01 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-03-11 02:30:01 --> 404 Page Not Found: Wp-json/oembed
+ERROR - 2025-03-11 03:37:31 --> 404 Page Not Found: Git/config
+ERROR - 2025-03-11 10:28:50 --> 404 Page Not Found: Vendor/phpunit
+ERROR - 2025-03-11 11:51:29 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-03-11 11:51:31 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-03-11 11:51:53 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-03-11 12:31:09 --> 404 Page Not Found: Wp-admin/index.php
+ERROR - 2025-03-11 13:24:07 --> 404 Page Not Found: Wp-admin/install.php
+ERROR - 2025-03-11 13:24:23 --> 404 Page Not Found: New/wp-admin
+ERROR - 2025-03-11 13:24:28 --> 404 Page Not Found: Old/wp-admin
+ERROR - 2025-03-11 13:24:33 --> 404 Page Not Found: Wordpress/wp-admin
+ERROR - 2025-03-11 13:24:39 --> 404 Page Not Found: Test/wp-admin
+ERROR - 2025-03-11 13:24:39 --> 404 Page Not Found: Blog/wp-admin
+ERROR - 2025-03-11 13:24:40 --> 404 Page Not Found: Cms/wp-admin
+ERROR - 2025-03-11 13:24:40 --> 404 Page Not Found: Web/wp-admin
+ERROR - 2025-03-11 13:24:41 --> 404 Page Not Found: Backup/wp-admin
+ERROR - 2025-03-11 13:24:42 --> 404 Page Not Found: Site/wp-admin
+ERROR - 2025-03-11 13:24:42 --> 404 Page Not Found: Oldsite/wp-admin
+ERROR - 2025-03-11 13:24:43 --> 404 Page Not Found: Shop/wp-admin
+ERROR - 2025-03-11 14:04:23 --> 404 Page Not Found: Media/system
+ERROR - 2025-03-11 14:04:23 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-03-11 21:31:35 --> 404 Page Not Found: Statswpcom/e-202226.js
+ERROR - 2025-03-11 23:04:33 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-03-11 23:04:33 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-03-11 23:04:33 --> 404 Page Not Found: Wp-admin/post-new.php

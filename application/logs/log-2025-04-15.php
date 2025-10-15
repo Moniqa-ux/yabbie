@@ -1,0 +1,34 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-04-15 04:32:42 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-04-15 04:32:43 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-04-15 04:32:45 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-04-15 04:51:09 --> 404 Page Not Found: Api/appsettings.json
+ERROR - 2025-04-15 04:51:12 --> 404 Page Not Found: Config/appsettings.json
+ERROR - 2025-04-15 04:51:13 --> 404 Page Not Found: Api/appsettings.Production.json
+ERROR - 2025-04-15 04:51:14 --> 404 Page Not Found: Api/appsettings.Docker.json
+ERROR - 2025-04-15 04:51:16 --> 404 Page Not Found: Api/appsettings.Staging.json
+ERROR - 2025-04-15 04:51:20 --> 404 Page Not Found: Api/appsettings.Staging.json
+ERROR - 2025-04-15 05:49:05 --> 404 Page Not Found: Api/appsettings.json
+ERROR - 2025-04-15 05:49:09 --> 404 Page Not Found: Config/appsettings.json
+ERROR - 2025-04-15 05:49:13 --> 404 Page Not Found: Api/appsettings.Production.json
+ERROR - 2025-04-15 05:49:15 --> 404 Page Not Found: Api/appsettings.Docker.json
+ERROR - 2025-04-15 05:49:17 --> 404 Page Not Found: Api/appsettings.Staging.json
+ERROR - 2025-04-15 11:49:09 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-04-15 11:49:10 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-04-15 11:49:10 --> 404 Page Not Found: Wp-json/oembed
+ERROR - 2025-04-15 12:41:00 --> 404 Page Not Found: Chat/629d0128b0d10b6f3e75cde0
+ERROR - 2025-04-15 22:16:16 --> 404 Page Not Found: Wp-includes/css
+ERROR - 2025-04-15 22:16:17 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:18 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:19 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:20 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:21 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:22 --> 404 Page Not Found: Wp-admin/shapes.php
+ERROR - 2025-04-15 22:16:28 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-04-15 22:16:30 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-04-15 22:16:31 --> 404 Page Not Found: Wp-admin/network
+ERROR - 2025-04-15 22:16:33 --> 404 Page Not Found: Wp-content/vuln.php
+ERROR - 2025-04-15 22:16:34 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:37 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-15 22:16:37 --> 404 Page Not Found: Wp-content/plugins

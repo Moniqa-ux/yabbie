@@ -1,0 +1,34 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-02-25 03:56:26 --> 404 Page Not Found: Media/system
+ERROR - 2025-02-25 03:56:26 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-02-25 07:05:48 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-02-25 07:21:00 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-02-25 07:21:04 --> 404 Page Not Found: Sites/default
+ERROR - 2025-02-25 07:21:06 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-02-25 10:59:47 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 11:00:03 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-02-25 11:00:19 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 12:18:47 --> 404 Page Not Found: Debug/paypal_wpp_debug.txt
+ERROR - 2025-02-25 12:26:44 --> 404 Page Not Found: Media/system
+ERROR - 2025-02-25 12:26:45 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-02-25 13:17:38 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 13:17:39 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-02-25 13:17:40 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 14:26:20 --> 404 Page Not Found: Well-known/security.txt
+ERROR - 2025-02-25 15:02:26 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-02-25 15:02:27 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-02-25 17:29:21 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 17:29:22 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-02-25 17:29:23 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 19:06:07 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:06:11 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:06:40 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:06:47 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:06:48 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:06:56 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-25 19:07:09 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-02-25 19:07:09 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-02-25 21:18:30 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-25 21:18:30 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-02-25 21:18:31 --> 404 Page Not Found: Wp-admin/post-new.php

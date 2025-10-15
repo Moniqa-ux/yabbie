@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="209.954 287.957 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="241.954" y1="287.957" x2="241.954" y2="351.957" id="gradient-0" gradientTransform="matrix(0.999841, 0.017838, -0.015373, 0.861644, 5.449014, 29.129343)">
+      <stop offset="0" style="stop-color: rgba(94, 93, 93, 0.93);"/>
+      <stop offset="1" style="stop-color: rgba(0, 0, 0, 0.93)"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="209.954" y="287.957" width="64" height="64" style="stroke: rgb(0, 0, 0); paint-order: stroke; stroke-width: 0px; fill: url(#gradient-0); stroke-linecap: round;" stroke="none" rx="11.314" ry="11.314"/>
+    <path d="M 230.087 298.416 C 230.153 298.689 231.774 305.271 233.702 313.053 L 237.206 327.206 L 237.206 334.251 L 237.206 341.275 L 241.544 341.233 L 245.859 341.17 L 245.968 333.494 L 246.1 325.818 L 249.539 312.064 C 251.423 304.514 252.978 298.226 252.978 298.142 C 252.978 298.037 250.941 297.953 248.422 297.953 L 243.866 297.953 L 242.814 304.199 C 242.245 307.648 241.697 310.655 241.609 310.886 C 241.5 311.139 241.062 309.015 240.405 305.103 C 239.835 301.696 239.309 298.689 239.244 298.416 C 239.134 297.953 239.112 297.953 234.556 297.953 L 229.978 297.953 L 230.087 298.416 Z" stroke="none" style="fill: rgb(255, 255, 255);"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: ALFA_DATA/alfacgiapi
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Alfacgiapi/perl.alfa
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Plugins/content
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-17 00:20:49 --> 404 Page Not Found: Plugins/content
+ERROR - 2025-04-17 00:20:52 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-04-17 00:48:25 --> 404 Page Not Found: Wp-includes/ID3
+ERROR - 2025-04-17 00:48:26 --> 404 Page Not Found: Blog/wp-includes
+ERROR - 2025-04-17 00:48:26 --> 404 Page Not Found: Web/wp-includes
+ERROR - 2025-04-17 00:48:26 --> 404 Page Not Found: Wordpress/wp-includes
+ERROR - 2025-04-17 00:48:26 --> 404 Page Not Found: Wp/wp-includes
+ERROR - 2025-04-17 00:48:27 --> 404 Page Not Found: 2020/wp-includes
+ERROR - 2025-04-17 00:48:27 --> 404 Page Not Found: 2019/wp-includes
+ERROR - 2025-04-17 00:48:27 --> 404 Page Not Found: 2021/wp-includes
+ERROR - 2025-04-17 00:48:27 --> 404 Page Not Found: Shop/wp-includes
+ERROR - 2025-04-17 00:48:27 --> 404 Page Not Found: Wp1/wp-includes
+ERROR - 2025-04-17 00:48:28 --> 404 Page Not Found: Test/wp-includes
+ERROR - 2025-04-17 00:48:28 --> 404 Page Not Found: Site/wp-includes
+ERROR - 2025-04-17 00:48:28 --> 404 Page Not Found: Cms/wp-includes
+ERROR - 2025-04-17 01:18:42 --> 404 Page Not Found: Git/config
+ERROR - 2025-04-17 01:29:25 --> 404 Page Not Found: Sites/all
+ERROR - 2025-04-17 07:36:15 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-04-17 07:36:21 --> 404 Page Not Found: Sites/default
+ERROR - 2025-04-17 07:36:23 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-04-17 11:11:55 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-04-17 11:11:55 --> 404 Page Not Found: Wp-json/sure-triggers
+ERROR - 2025-04-17 17:04:34 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-04-17 17:04:36 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-04-17 17:04:37 --> 404 Page Not Found: Admin/.env
+ERROR - 2025-04-17 17:04:38 --> 404 Page Not Found: Api/.env
+ERROR - 2025-04-17 23:05:16 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-04-17 23:05:29 --> 404 Page Not Found: Sites/default
+ERROR - 2025-04-17 23:05:30 --> 404 Page Not Found: Admin/controller

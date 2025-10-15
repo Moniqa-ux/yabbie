@@ -1,0 +1,33 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-03-03 04:25:46 --> 404 Page Not Found: Wordpress/wp-login.php
+ERROR - 2025-03-03 05:08:11 --> 404 Page Not Found: Api/.env
+ERROR - 2025-03-03 05:08:13 --> 404 Page Not Found: Login/.env
+ERROR - 2025-03-03 05:08:13 --> 404 Page Not Found: Local/.env
+ERROR - 2025-03-03 05:08:13 --> 404 Page Not Found: Admin/.env
+ERROR - 2025-03-03 05:08:14 --> 404 Page Not Found: Dev/.env
+ERROR - 2025-03-03 05:08:15 --> 404 Page Not Found: _profiler/phpinfo
+ERROR - 2025-03-03 06:28:33 --> 404 Page Not Found: Api/.env
+ERROR - 2025-03-03 06:28:35 --> 404 Page Not Found: Login/.env
+ERROR - 2025-03-03 06:28:35 --> 404 Page Not Found: Local/.env
+ERROR - 2025-03-03 06:28:35 --> 404 Page Not Found: Admin/.env
+ERROR - 2025-03-03 06:28:36 --> 404 Page Not Found: Dev/.env
+ERROR - 2025-03-03 06:28:37 --> 404 Page Not Found: _profiler/phpinfo
+ERROR - 2025-03-03 07:57:25 --> 404 Page Not Found: Media/system
+ERROR - 2025-03-03 07:57:25 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-03-03 15:33:46 --> 404 Page Not Found: Wp-admin/xl2023.php
+ERROR - 2025-03-03 15:33:47 --> 404 Page Not Found: Wp-includes/xl2023.php
+ERROR - 2025-03-03 15:33:47 --> 404 Page Not Found: Well-known/acme-challenge
+ERROR - 2025-03-03 15:33:47 --> 404 Page Not Found: Wp-admin/includes
+ERROR - 2025-03-03 15:33:48 --> 404 Page Not Found: Wp-admin/maint
+ERROR - 2025-03-03 15:33:48 --> 404 Page Not Found: Wp-content/upgrade
+ERROR - 2025-03-03 15:33:48 --> 404 Page Not Found: Images/iR7SzrsOUEP.php
+ERROR - 2025-03-03 15:33:49 --> 404 Page Not Found: Wp-admin/user
+ERROR - 2025-03-03 15:33:49 --> 404 Page Not Found: Wp-admin/js
+ERROR - 2025-03-03 15:33:49 --> 404 Page Not Found: Wp-admin/network
+ERROR - 2025-03-03 15:33:50 --> 404 Page Not Found: Wp-admin/images
+ERROR - 2025-03-03 15:33:51 --> 404 Page Not Found: Cgi-bin/iR7SzrsOUEP.php
+ERROR - 2025-03-03 15:33:51 --> 404 Page Not Found: Wp-content/xl2023.php
+ERROR - 2025-03-03 15:33:51 --> 404 Page Not Found: Wp-content/uploads
+ERROR - 2025-03-03 19:34:27 --> 404 Page Not Found: Vendor/phpunit
+ERROR - 2025-03-03 23:23:31 --> 404 Page Not Found: Git/config

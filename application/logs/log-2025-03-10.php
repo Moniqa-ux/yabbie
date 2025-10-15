@@ -1,0 +1,35 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-03-10 00:04:36 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-03-10 00:04:40 --> 404 Page Not Found: Sites/default
+ERROR - 2025-03-10 00:04:42 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-03-10 02:16:32 --> 404 Page Not Found: Media/system
+ERROR - 2025-03-10 02:16:32 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-03-10 02:18:31 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:18:32 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:18:53 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:18:58 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:19:00 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:19:08 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-03-10 02:19:17 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-03-10 02:19:20 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-03-10 10:45:58 --> 404 Page Not Found: Statswpcom/e-202226.js
+ERROR - 2025-03-10 11:37:00 --> 404 Page Not Found: Assets/plugins
+ERROR - 2025-03-10 11:37:00 --> 404 Page Not Found: Public/assets
+ERROR - 2025-03-10 11:37:02 --> 404 Page Not Found: Admin/assets
+ERROR - 2025-03-10 15:48:12 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-03-10 15:48:13 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-03-10 15:48:14 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-03-10 17:16:31 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-03-10 17:16:51 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-03-10 17:16:51 --> 404 Page Not Found: Wp-json/oembed
+ERROR - 2025-03-10 18:18:13 --> 404 Page Not Found: Media/system
+ERROR - 2025-03-10 18:18:15 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-03-10 19:33:57 --> 404 Page Not Found: Git/config
+ERROR - 2025-03-10 19:33:58 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-03-10 19:33:58 --> 404 Page Not Found: Aws/config
+ERROR - 2025-03-10 19:33:58 --> 404 Page Not Found: Ssh/id_rsa
+ERROR - 2025-03-10 19:33:58 --> 404 Page Not Found: Git/config
+ERROR - 2025-03-10 19:33:59 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-03-10 19:33:59 --> 404 Page Not Found: Aws/config
+ERROR - 2025-03-10 19:33:59 --> 404 Page Not Found: Ssh/id_rsa

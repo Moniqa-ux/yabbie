@@ -1,0 +1,29 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-02-04 00:15:17 --> 404 Page Not Found: Blog/wp-login.php
+ERROR - 2025-02-04 00:15:22 --> 404 Page Not Found: User/login
+ERROR - 2025-02-04 00:15:23 --> 404 Page Not Found: Admin/index.php
+ERROR - 2025-02-04 00:15:24 --> 404 Page Not Found: Admin/users
+ERROR - 2025-02-04 00:28:51 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-02-04 00:28:51 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-02-04 00:28:51 --> 404 Page Not Found: Wp-json/oembed
+ERROR - 2025-02-04 08:12:49 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-04 08:12:49 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-02-04 08:12:49 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-02-04 09:01:24 --> 404 Page Not Found: Svn/entries
+ERROR - 2025-02-04 11:22:53 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-02-04 11:52:51 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-04 11:52:54 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-04 11:53:03 --> 404 Page Not Found: Wp-includes/images
+ERROR - 2025-02-04 11:53:08 --> 404 Page Not Found: Wp-includes/images
+ERROR - 2025-02-04 11:54:11 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-02-04 11:54:27 --> 404 Page Not Found: Wp-content/themes
+ERROR - 2025-02-04 11:54:30 --> 404 Page Not Found: Wp-includes/widgets
+ERROR - 2025-02-04 11:54:36 --> 404 Page Not Found: Wp-includes/widgets
+ERROR - 2025-02-04 11:54:45 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-04 11:54:49 --> 404 Page Not Found: Wp-content/plugins
+ERROR - 2025-02-04 12:10:11 --> 404 Page Not Found: Media/system
+ERROR - 2025-02-04 12:10:12 --> 404 Page Not Found: Wp-includes/js
+ERROR - 2025-02-04 12:54:39 --> 404 Page Not Found: Js/twint_ch.js
+ERROR - 2025-02-04 17:19:08 --> 404 Page Not Found: Aws/credentials
+ERROR - 2025-02-04 23:06:17 --> 404 Page Not Found: Git/config

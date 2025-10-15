@@ -1,0 +1,29 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-04-12 00:50:30 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-04-12 00:50:36 --> 404 Page Not Found: Sites/default
+ERROR - 2025-04-12 00:50:40 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-04-12 01:51:06 --> 404 Page Not Found: Wp-admin/css
+ERROR - 2025-04-12 01:51:17 --> 404 Page Not Found: Sites/default
+ERROR - 2025-04-12 01:51:20 --> 404 Page Not Found: Admin/controller
+ERROR - 2025-04-12 05:24:32 --> 404 Page Not Found: _profiler/phpinfo.php
+ERROR - 2025-04-12 06:31:06 --> 404 Page Not Found: Admin/server
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Wp-includes/ID3
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Blog/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Web/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Wordpress/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Wp/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: 2020/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: 2019/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: 2021/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Shop/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Wp1/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Test/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Site/wp-includes
+ERROR - 2025-04-12 07:24:02 --> 404 Page Not Found: Cms/wp-includes
+ERROR - 2025-04-12 08:33:39 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-04-12 08:33:40 --> 404 Page Not Found: Wp-admin/edit-tags.php
+ERROR - 2025-04-12 08:33:41 --> 404 Page Not Found: Wp-admin/post-new.php
+ERROR - 2025-04-12 09:08:15 --> 404 Page Not Found: Wp-includes/wlwmanifest.xml
+ERROR - 2025-04-12 09:08:15 --> 404 Page Not Found: Wp-json/wp
+ERROR - 2025-04-12 09:08:15 --> 404 Page Not Found: Wp-json/oembed

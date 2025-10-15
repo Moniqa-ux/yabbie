@@ -1,0 +1,18 @@
+[17-04-2020 04:12:17] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:12:20] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:12:20] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
+[17-04-2020 04:13:35] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:13:37] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:13:37] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
+[17-04-2020 04:18:56] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:18:58] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:18:58] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
+[17-04-2020 04:20:22] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:20:24] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:20:24] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
+[17-04-2020 04:20:27] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:20:29] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:20:29] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
+[17-04-2020 04:20:29] PayPal\Core\PayPalHttpConnection : INFO: POST https://api.sandbox.paypal.com/v1/oauth2/token
+[17-04-2020 04:20:31] PayPal\Core\PayPalHttpConnection : INFO: Response Status 	: 401
+[17-04-2020 04:20:31] PayPal\Core\PayPalHttpConnection : ERROR: Got Http response code 401 when accessing https://api.sandbox.paypal.com/v1/oauth2/token. {"error":"invalid_client","error_description":"Client Authentication failed"}
